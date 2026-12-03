@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Рекомендации родителям — A4</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--pv:#6c2bd9;--pk:#ff3d81;--yl:#ffc800;--bl:#1b8fe0;--gr:#2fa84f;--or:#f57c00;--ink:#26194a;--pg:#1b1038;--pg2:#3a1b7a;--chip:#ffffff22;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--pg:#0d0820;--pg2:#25104f}}
+:root[data-theme="dark"]{color-scheme:dark;--pg:#0d0820;--pg2:#25104f}
+:root[data-theme="light"]{--pg:#efe6ff;--pg2:#ffd9ec;--chip:#26194a18}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px);height:100%}
+*{box-sizing:border-box}
+body{margin:0;min-height:100%;font:700 15px/1.45 Nunito,system-ui,"Segoe UI",Arial,sans-serif;color:var(--ink);background:linear-gradient(120deg,var(--pg),var(--pg2),var(--pg));background-size:300% 300%;animation:bgm 18s ease infinite;overflow-x:hidden}
+@keyframes bgm{50%{background-position:100% 50%}}
+.tb{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;gap:10px;align-items:center;justify-content:center;padding:10px;margin:0 auto;width:max-content;max-width:96vw;border-radius:0 0 22px 22px;background:#ffffff22;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:#fff;border:1px solid #ffffff44;border-top:0}
+.tb b{font-weight:900;white-space:nowrap}.tb button{border:0;border-radius:14px;padding:8px 14px;font:900 14px Nunito,sans-serif;cursor:pointer;color:#fff;background:var(--pk);box-shadow:0 4px 0 #b3195a;transition:transform .15s}
+.tb button:active{transform:translateY(3px);box-shadow:0 1px 0 #b3195a}
+#pg{position:fixed;left:0;top:0;height:5px;width:0;background:linear-gradient(90deg,var(--yl),var(--pk),var(--bl));z-index:30}
+.sheets{padding:24px 0 60px;display:flex;flex-direction:column;align-items:center;gap:34px}
+.sheet{position:relative;width:794px;height:1123px;flex:none;background:#fff;border-radius:6px;box-shadow:0 30px 70px #0008;padding:44px;overflow:hidden;opacity:0;transform:translateY(50px) scale(.97);transition:opacity .8s,transform .8s}
+.sheet.in{opacity:1;transform:none}
+.sheet::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,#6c2bd912 2px,transparent 2.5px) 0 0/26px 26px;pointer-events:none}
+.sheet>*{position:relative}
+.hd{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.hd h2{margin:0;flex:1;font-size:34px;font-weight:900;line-height:1.05;background:linear-gradient(90deg,var(--pv),var(--pk));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hd small{display:block;font-size:15px;color:#7a6aa8;font-weight:700;-webkit-text-fill-color:#7a6aa8}
+.ic{width:66px;height:66px;border-radius:22px;display:grid;place-items:center;font-size:34px;background:var(--yl);box-shadow:0 6px 0 #c79500;animation:wob 3s ease-in-out infinite}
+.pn{width:40px;height:40px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:900}
+@keyframes wob{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg) scale(1.06)}}
+.bento{display:grid;gap:16px}
+.c2{grid-template-columns:1fr 1fr}
+.bx{--c:var(--pv);--d:#3d138f;position:relative;border-radius:26px;padding:20px 22px;color:#fff;background:var(--c);box-shadow:0 7px 0 var(--d);transition:transform .25s;opacity:0;transform:translateY(24px)}
+.in .bx,.in .rv{opacity:1;transform:none;transition:opacity .6s calc(var(--i,0)*.09s + .25s),transform .6s calc(var(--i,0)*.09s + .25s)}
+.in .bx:hover{transform:translateY(-6px) rotate(-.8deg);transition-delay:0s}
+.bx h3{margin:0 0 8px;font-size:21px;font-weight:900;display:flex;gap:10px;align-items:center}
+.bx h3 i{font-style:normal;font-size:30px;display:inline-block;animation:bob 2.4s ease-in-out infinite}
+.bx ul{margin:0;padding-left:20px}.bx li{margin:3px 0}
+@keyframes bob{50%{transform:translateY(-5px) rotate(8deg)}}
+.pk{--c:var(--pk);--d:#b3195a}.yl{--c:var(--yl);--d:#c79500;color:var(--ink)}.bl{--c:var(--bl);--d:#0e63a3}.gr{--c:var(--gr);--d:#1b7233}.or{--c:var(--or);--d:#a34f00}.ink{--c:var(--ink);--d:#000}
+.span2{grid-column:span 2}
+.memo{border-radius:24px;padding:16px 20px 16px 76px;background:#fff6c7;color:#4a3600;border:3px dashed var(--or);position:relative;margin-top:16px;opacity:0;transform:scale(.94)}
+.memo::before{content:"💡";position:absolute;left:18px;top:50%;margin-top:-26px;font-size:40px;animation:bob 2s infinite}
+.in .memo{opacity:1;transform:none;transition:.7s .9s}
+/* cover */
+.cover{padding:0;background:linear-gradient(135deg,#6c2bd9,#ff3d81 55%,#ff9600);background-size:200% 200%;animation:bgm 10s ease infinite;color:#fff;text-align:center}
+.cover::before{display:none}
+.blob{position:absolute!important;border-radius:50%;filter:blur(2px);opacity:.35;animation:fl 7s ease-in-out infinite}
+@keyframes fl{50%{transform:translate(18px,-34px) rotate(15deg)}}
+.cover h1{font-size:78px;line-height:.95;font-weight:900;margin:150px 0 14px;text-shadow:0 6px 0 #0003;letter-spacing:-1px}
+.cover h1 span{display:block;background:linear-gradient(90deg,#fff,#ffc800,#fff);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 3s linear infinite}
+@keyframes sh{to{background-position:200% 0}}
+.cover p{font-size:24px;margin:0;font-weight:800;opacity:.95}
+.stk{position:absolute!important;font-size:64px;animation:fl 5s ease-in-out infinite;filter:drop-shadow(0 8px 0 #0003)}
+.stats{display:flex;gap:14px;justify-content:center;margin-top:60px}
+.st{background:#ffffff2e;backdrop-filter:blur(8px);border:2px solid #fff6;border-radius:24px;padding:16px 22px;min-width:130px}
+.st b{display:block;font-size:46px;font-weight:900;line-height:1}.st span{font-size:14px}
+.mq{position:absolute!important;left:0;right:0;bottom:70px;background:var(--ink);transform:rotate(-2deg) scale(1.05);padding:14px 0;overflow:hidden;white-space:nowrap}
+.mq div{display:inline-block;font-weight:900;font-size:24px;color:var(--yl);animation:mq 18s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+.cv-q{position:absolute!important;bottom:20px;left:0;right:0;font-size:17px;font-style:italic;opacity:.95}
+/* ages */
+.age{display:flex;gap:18px;align-items:center;margin-bottom:16px;height:178px}
+.age .big{flex:none;width:130px;text-align:center;font-weight:900;font-size:44px;line-height:1}
+.age .big small{display:block;font-size:14px;margin-top:6px;opacity:.9}
+/* steps */
+.step{height:228px}
+.step .nm{position:absolute;right:16px;top:8px;font-size:68px;font-weight:900;opacity:.22}
+/* pairs */
+.pr{display:grid;grid-template-columns:1fr 38px 1fr;gap:10px;align-items:center;margin-bottom:12px}
+.pr div{border-radius:20px;padding:12px 16px;opacity:0;transform:translateX(-20px)}.pr .v{transform:translateX(20px)}
+.in .pr div{opacity:1;transform:none;transition:.6s calc(var(--i)*.1s + .3s)}
+.x{background:#ffe1ec;color:#8a1040;box-shadow:0 5px 0 #f4a4c3}.v{background:#d9f7de;color:#0e5222;box-shadow:0 5px 0 #92d9a1}
+.pr b{text-align:center;font-size:24px;color:var(--pv);animation:bob 2s infinite}
+/* checklist */
+.ck{display:flex;gap:12px;align-items:center;background:#f3ebff;border-radius:20px;padding:12px 14px;cursor:pointer;box-shadow:0 5px 0 #cdb8f5;transition:.2s;user-select:none;font-size:14px}
+.ck:hover{transform:translateY(-3px)}
+.ck input{display:none}
+.ck u{flex:none;width:30px;height:30px;border-radius:10px;border:3px solid var(--pv);background:#fff;display:grid;place-items:center;font-size:18px;color:transparent;text-decoration:none;transition:.25s}
+.ck input:checked+u{background:var(--gr);border-color:var(--gr);color:#fff;transform:rotate(360deg) scale(1.1)}
+.ck:has(input:checked){background:#d9f7de;box-shadow:0 5px 0 #92d9a1}
+.rg{display:flex;gap:24px;align-items:center}
+.rg svg{flex:none;width:200px;height:200px;transform:rotate(-90deg)}
+.rg circle{fill:none;stroke-width:18;stroke-linecap:round}
+#arc{stroke:url(#gd);stroke-dasharray:502;stroke-dashoffset:502;transition:stroke-dashoffset .8s cubic-bezier(.3,1.4,.5,1)}
+.rg .tx{position:absolute;left:44px;width:200px;text-align:center;font-weight:900;font-size:52px;line-height:200px;color:var(--pv)}
+#cf{position:fixed;inset:0;pointer-events:none;z-index:40}
+@media print{
+@page{size:A4;margin:0}
+body{background:#fff!important;animation:none}.tb,#pg,#cf{display:none!important}
+.sheets{padding:0;gap:0;display:block}
+.sheet{zoom:1!important;margin:0;border-radius:0;box-shadow:none;page-break-after:always;break-after:page;opacity:1!important;transform:none!important}
+.bx,.memo,.pr div,.sheet *{opacity:1!important;transform:none!important;animation:none!important}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div id="pg"></div><canvas id="cf"></canvas>
+<div class="tb"><b>📘 Пособие для родителей · A4</b></div>
+<main class="sheets">
+
+<!-- 1 COVER -->
+<section class="sheet cover">
+<div class="blob" style="width:260px;height:260px;background:#ffc800;left:-60px;top:80px"></div>
+<div class="blob" style="width:200px;height:200px;background:#1cb0f6;right:-40px;top:300px;animation-delay:-2s"></div>
+<div class="blob" style="width:160px;height:160px;background:#58cc02;left:60px;bottom:260px;animation-delay:-4s"></div>
+<div class="stk" style="left:70px;top:70px">⭐</div><div class="stk" style="right:80px;top:100px;animation-delay:-1s">💜</div><div class="stk" style="right:120px;top:380px;animation-delay:-2s">🧸</div><div class="stk" style="left:90px;top:420px;animation-delay:-3s">🎈</div>
+<h1>РЕКОМЕНДАЦИИ<span>РОДИТЕЛЯМ</span></h1>
+<p>о воспитании и поведении ребёнка</p>
+<div class="stats"><div class="st"><b data-n="5">0</b><span>принципов</span></div><div class="st"><b data-n="6">0</b><span>шагов при капризах</span></div><div class="st"><b data-n="15">0</b><span>минут внимания</span></div></div>
+<div class="mq"><div>ЛЮБОВЬ ✦ ГРАНИЦЫ ✦ ВНИМАНИЕ ✦ ПРИМЕР ✦ УВАЖЕНИЕ ✦ ТЕРПЕНИЕ ✦ ЛЮБОВЬ ✦ ГРАНИЦЫ ✦ ВНИМАНИЕ ✦ ПРИМЕР ✦ УВАЖЕНИЕ ✦ ТЕРПЕНИЕ ✦ </div></div>
+<div class="cv-q">«Ребёнок учится тому, что видит у себя дома»</div>
+</section>
+
+<!-- 2 PRINCIPLES -->
+<section class="sheet">
+<div class="hd"><div class="ic">💎</div><h2>Главные принципы<small>Основа спокойного воспитания</small></h2><div class="pn">2</div></div>
+<div class="bento c2">
+<div class="bx pk" style="--i:0;height:262px"><h3><i>❤️</i>Любовь без условий</h3><ul><li>Любите не «за пятёрки», а просто так.</li><li>Говорите «я тебя люблю» каждый день.</li><li>Осуждайте поступок, а не личность: «Ты поступил плохо», а не «Ты плохой».</li></ul></div>
+<div class="bx or" style="--i:1;height:262px"><h3><i>🤝</i>Единые требования</h3><ul><li>Мама, папа и бабушки договариваются заранее.</li><li>Запрет действует всегда, а не «по настроению».</li><li>Правил немного — 3–5.</li></ul></div>
+<div class="bx gr" style="--i:2;height:262px"><h3><i>🪞</i>Личный пример</h3><ul><li>Дети копируют поступки, а не слова.</li><li>Хотите меньше экрана — отложите свой телефон.</li><li>Извиняйтесь, когда неправы.</li></ul></div>
+<div class="bx bl" style="--i:3;height:262px"><h3><i>🗣️</i>Уважение и выбор</h3><ul><li>Давайте выбор из двух вариантов.</li><li>Выслушивайте до конца.</li><li>Не сравнивайте с другими детьми.</li></ul></div>
+<div class="bx span2" style="--i:4;height:210px"><h3><i>🌟</i>Похвала и поддержка</h3><ul><li>Хвалите за старание: «Ты так старался!»</li><li>Хвалите конкретно: «Ты аккуратно собрал игрушки» лучше, чем «Молодец».</li><li>На одно замечание — минимум три тёплых слова. Ошибка — шаг в обучении.</li></ul></div>
+</div>
+<div class="memo"><b>Главное:</b> ребёнку важно чувствовать — меня любят, меня слышат, мне можно доверять.</div>
+</section>
+
+<!-- 3 AGES -->
+<section class="sheet">
+<div class="hd"><div class="ic">🎂</div><h2>Возрастные особенности<small>Чего ждать и как себя вести</small></h2><div class="pn">3</div></div>
+<div class="bx or age" style="--i:0"><div class="big">3–4<small>года · «Я сам!»</small></div><ul><li>Упрямство — норма: ребёнок осознаёт себя.</li><li>Давайте простые поручения и выбор.</li><li>Короткие фразы, один запрет за раз.</li></ul></div>
+<div class="bx bl age" style="--i:1"><div class="big">5–6<small>лет · «Почему?»</small></div><ul><li>Море вопросов — отвечайте просто.</li><li>Ролевые игры, учите ждать очереди.</li><li>Обсуждайте чувства: «Ты злишься, потому что…»</li></ul></div>
+<div class="bx gr age" style="--i:2"><div class="big">7–10<small>лет · школьник</small></div><ul><li>Хвалите за усилия, интересуйтесь школой.</li><li>Помогайте с режимом, но не делайте уроки за него.</li><li>Учите решать конфликты словами.</li></ul></div>
+<div class="bx pk age" style="--i:3"><div class="big">11–14<small>лет · подросток</small></div><ul><li>Растёт потребность в независимости.</li><li>Меньше приказов — больше договорённостей.</li><li>Не высмеивайте переживания, оставайтесь на связи.</li></ul></div>
+<div class="memo">Нет «плохих» детей — есть неудовлетворённые потребности: во внимании, безопасности, признании.</div>
+</section>
+
+<!-- 4 TANTRUMS -->
+<section class="sheet">
+<div class="hd"><div class="ic">🌪️</div><h2>Капризы и истерики<small>Пошаговый план из шести шагов</small></h2><div class="pn">4</div></div>
+<div class="bento c2">
+<div class="bx pk step" style="--i:0"><div class="nm">1</div><h3><i>🧘</i>Сохраните спокойствие</h3>Сделайте вдох. Ваше спокойствие — «якорь» для ребёнка. Крик в ответ усиливает крик.</div>
+<div class="bx or step" style="--i:1"><div class="nm">2</div><h3><i>💬</i>Назовите чувство</h3>«Ты расстроен, потому что хотел ещё мультфильм». Чувства важно признать.</div>
+<div class="bx gr step" style="--i:2"><div class="nm">3</div><h3><i>🫂</i>Будьте рядом</h3>Не стыдите и не угрожайте. Предложите объятия, воды, тихое место.</div>
+<div class="bx bl step" style="--i:3"><div class="nm">4</div><h3><i>⏳</i>Дождитесь тишины</h3>В разгар истерики объяснения не работают. Поговорите, когда эмоции уйдут.</div>
+<div class="bx step" style="--i:4"><div class="nm">5</div><h3><i>🚧</i>Назовите границу</h3>«Телевизор на сегодня закончился. Завтра посмотрим снова». Без лекций.</div>
+<div class="bx ink step" style="--i:5"><div class="nm">6</div><h3><i>🛠️</i>Найдите решение</h3>«Что сделаем, чтобы в следующий раз было легче?» Закрепите хорошее поведение.</div>
+</div>
+<div class="memo"><b>Не поддавайтесь на шантаж:</b> если один раз уступить крику, ребёнок решит, что слёзы — рабочий способ. Будьте добры в тоне и твёрды в решении.</div>
+</section>
+
+<!-- 5 COMMUNICATION -->
+<section class="sheet">
+<div class="hd"><div class="ic">🗨️</div><h2>Правила общения<small>Как говорить, чтобы дети слушали</small></h2><div class="pn">5</div></div>
+<div class="pr" style="--i:0"><div class="x">«Сколько можно повторять!»</div><b>➜</b><div class="v">«Давай договоримся: игрушки убираем до ужина».</div></div>
+<div class="pr" style="--i:1"><div class="x">«Ты вечно всё портишь!»</div><b>➜</b><div class="v">«Не получилось. Давай попробуем ещё раз вместе».</div></div>
+<div class="pr" style="--i:2"><div class="x">«Не плачь, ничего страшного!»</div><b>➜</b><div class="v">«Вижу, тебе обидно. Я рядом».</div></div>
+<div class="pr" style="--i:3"><div class="x">«Почему ты не как Маша?»</div><b>➜</b><div class="v">«Мне нравится, как ты стараешься».</div></div>
+<div class="pr" style="--i:4"><div class="x">«Замолчи!»</div><b>➜</b><div class="v">«Мне трудно слушать, когда кричат. Скажи спокойно».</div></div>
+<div class="pr" style="--i:5"><div class="x">«Я тебе сто раз говорила!»</div><b>➜</b><div class="v">«Расскажи, что тебе мешает это сделать?»</div></div>
+<h3 style="margin:20px 0 12px;font-size:24px;font-weight:900;color:var(--pv)">⭐ Золотые правила разговора</h3>
+<div class="bento c2">
+<div class="bx bl" style="--i:6">👀 Присядьте на уровень глаз ребёнка.</div>
+<div class="bx gr" style="--i:7">🙋 «Я-сообщения»: «Я расстраиваюсь, когда…»</div>
+<div class="bx or" style="--i:8">🎯 Одна конкретная просьба, а не лекция.</div>
+<div class="bx pk" style="--i:9">📵 Слушайте без телефона и не перебивайте.</div>
+</div>
+<div class="memo"><b>15 минут</b> полного внимания в день значат больше, чем часы «рядом, но отдельно».</div>
+</section>
+
+<!-- 6 ROUTINE + DO/DONT -->
+<section class="sheet">
+<div class="hd"><div class="ic">⏰</div><h2>Режим, гаджеты, самостоятельность<small>Три опоры дисциплины · Можно и нельзя</small></h2><div class="pn">6</div></div>
+<div class="bento" style="grid-template-columns:repeat(3,1fr)">
+<div class="bx bl" style="--i:0;height:250px;font-size:14px"><h3><i>🌙</i>Режим</h3><ul><li>Подъём и сон в одно время.</li><li>Дошкольнику 10–12 ч сна, школьнику 9–11.</li><li>Предсказуемость снижает капризы.</li></ul></div>
+<div class="bx or" style="--i:1;height:250px;font-size:14px"><h3><i>📱</i>Гаджеты</h3><ul><li>Время — по договорённости.</li><li>Не за едой и за час до сна.</li><li>Есть альтернатива: прогулки, игры.</li></ul></div>
+<div class="bx gr" style="--i:2;height:250px;font-size:14px"><h3><i>🌱</i>Сам!</h3><ul><li>Посильные дела: стол, портфель.</li><li>Не делайте за него то, что он может сам.</li><li>Таблица с наклейками.</li></ul></div>
+</div>
+<div class="bento c2" style="margin-top:20px">
+<div class="bx" style="--i:3;--c:#d9f7de;--d:#92d9a1;color:#0e5222;height:470px"><h3><i>✔️</i>Можно</h3><ul style="line-height:1.9"><li>Обнимать каждый день</li><li>Выслушивать, не перебивая</li><li>Устанавливать понятные правила</li><li>Хвалить за старание</li><li>Проводить время вместе</li><li>Признавать свои ошибки</li><li>Обращаться к специалисту</li></ul></div>
+<div class="bx" style="--i:4;--c:#ffe1ec;--d:#f4a4c3;color:#8a1040;height:470px"><h3><i>🚫</i>Нельзя</h3><ul style="line-height:1.9"><li>Кричать, оскорблять, унижать</li><li>Бить и запугивать</li><li>Сравнивать с другими детьми</li><li>Ругать при посторонних</li><li>Обещать и не выполнять</li><li>Наказывать лишением любви</li><li>Решать за ребёнка все проблемы</li></ul></div>
+</div>
+</section>
+
+<!-- 7 CHECKLIST -->
+<section class="sheet">
+<div class="hd"><div class="ic">✅</div><h2>Чек-лист для родителей<small>Нажимайте на пункты — отметьте неделю</small></h2><div class="pn">7</div></div>
+<div class="bento c2" id="ckl"></div>
+<div class="rg" style="margin-top:26px;position:relative">
+<svg viewBox="0 0 200 200"><defs><linearGradient id="gd"><stop offset="0" stop-color="#ff3d81"/><stop offset="1" stop-color="#ffc800"/></linearGradient></defs><circle cx="100" cy="100" r="80" stroke="#efe6ff"/><circle id="arc" cx="100" cy="100" r="80"/></svg>
+<div class="tx" id="sc">0</div>
+<div style="margin-left:210px"><h3 style="margin:0 0 6px;font-size:26px;font-weight:900;color:var(--pv)" id="msg">Отметьте, что получилось</h3><div id="sub">8–10 — отлично! 5–7 — хорошо. 0–4 — выберите один пункт и начните с него.</div></div>
+</div>
+<div class="memo">Если поведение ребёнка сильно тревожит (агрессия, замкнутость, страхи), обратитесь к школьному психологу или педиатру.</div>
+</section>
+</main>
+<script>
+var Q=["Сказал(а) «люблю тебя»","Выслушал(а) без телефона","Похвалил(а) за дело","Сдержал(а) обещание","Не кричал(а) и не унижал(а)","Договорились о правилах дня","15 минут вместе без гаджетов","Дал(а) сделать самому","Признал(а) свою ошибку","Легли спать вовремя"];
+var L=document.getElementById("ckl");
+Q.forEach(function(q,i){var l=document.createElement("label");l.className="ck rv";l.style.setProperty("--i",i);l.innerHTML='<input type="checkbox"><u>✓</u>'+q;L.appendChild(l)});
+var msgs=["Отметьте, что получилось","Хорошее начало!","Вы стараетесь — это главное","Отличный путь!","Супер-родитель! 🎉"];
+L.addEventListener("change",function(){var n=L.querySelectorAll("input:checked").length;
+document.getElementById("arc").style.strokeDashoffset=502-502*n/10;document.getElementById("sc").textContent=n;
+document.getElementById("msg").textContent=msgs[n==0?0:n<4?1:n<7?2:n<10?3:4];if(n==10)boom()});
+var sh=[].slice.call(document.querySelectorAll(".sheet"));
+function fit(){var k=Math.min(1,(innerWidth-14)/794);sh.forEach(function(s){s.style.zoom=k})}fit();addEventListener("resize",fit);
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");e.target.querySelectorAll("[data-n]").forEach(function(b){var t=+b.dataset.n,s=performance.now();(function f(n){var p=Math.min(1,(n-s)/1400);b.textContent=Math.round(t*p);if(p<1)requestAnimationFrame(f)})(s)});io.unobserve(e.target)}})},{threshold:.15});
+sh.forEach(function(s){io.observe(s)});
+addEventListener("scroll",function(){var d=document.documentElement;document.getElementById("pg").style.width=(scrollY/(d.scrollHeight-innerHeight)*100)+"%"});
+function boom(){var c=document.getElementById("cf"),x=c.getContext("2d");c.width=innerWidth;c.height=innerHeight;var cl=["#ff3d81","#ffc800","#1cb0f6","#58cc02","#6c2bd9"],p=[];for(var i=0;i<140;i++)p.push({x:innerWidth/2,y:innerHeight/2,vx:(Math.random()-.5)*16,vy:Math.random()*-16-3,c:cl[i%5],s:5+Math.random()*7});
+var t=0;(function f(){x.clearRect(0,0,c.width,c.height);p.forEach(function(q){q.x+=q.vx;q.y+=q.vy;q.vy+=.4;x.fillStyle=q.c;x.fillRect(q.x,q.y,q.s,q.s)});if(++t<130)requestAnimationFrame(f);else x.clearRect(0,0,c.width,c.height)})()}
+</script>
+</body>
+</html>
